@@ -74,11 +74,11 @@ css 檔案) */
     /* 核⼼技巧：防⽌卡⽚被欄位裁切跨欄
     */
     margin-bottom: 20px;
-    background-color: #ffffff;
+    background-color: #97b2e7;
     border: 1px solid #e9ecef;
     border-radius: 12px;
     padding: 16px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 6px rgba(137, 6, 218, 0.05);
 }
 
 /* ⼿機版還原為單欄顯⽰ */
